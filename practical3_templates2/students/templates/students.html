@@ -1,0 +1,19 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<H1>STUDENT LIST</H1>
+<nav>
+    <a href="{%url 'home' %}">HOME</a>
+</nav>
+{% for student in students %}
+<p>Student ID: {{student.id}}</p>
+<p>Full Name: {{student.full_name}}</p>
+<p>Email: {{student.email}}</p>
+<p>Age: {{student.age}}</p>
+<a href = "{%url 'update' student.id %}">UPDATE</a>
+<a href="{%url 'delete' student.id %}">DELETE</a>
+{%empty%}
+<p>No student Registered</p>
+{%endfor%}
+
+{% endblock %}

@@ -1,0 +1,12 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<h1>STUDENT REGISTRATION FORM</h1>
+<form method="POST">
+    {%csrf_token%}
+    <table>
+        {{form.as_table}}
+    </table>
+    <button type="submit">REGISTER</button>
+</form>
+{% endblock %}

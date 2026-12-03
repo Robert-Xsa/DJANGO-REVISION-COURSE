@@ -1,0 +1,12 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<H1>SIGNUP FORM</H1>
+<form method="POST">
+    {%csrf_token%}
+    <table>
+        {{form.as_table}}
+    </table>
+    <button type="submit">SIGNUP</button>
+</form>
+{% endblock %}
